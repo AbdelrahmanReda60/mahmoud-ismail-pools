@@ -1,0 +1,130 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "beforeAfter": "Before & After",
+    "experience": "Experience",
+    "about": "About Mahmoud",
+    "process": "Workflow",
+    "contact": "Contact",
+    "consultation": "Request Consultation",
+    "quote": "Request Quote",
+    "whatsappDirect": "WhatsApp Direct"
+  },
+  "hero": {
+    "badge": "15+ Years Specialized Professional Experience",
+    "title": "Electromechanical Execution & Supervision of Pools & Fountains",
+    "subtitle": "Proven on-site expertise in swimming pool plumbing, architectural fountains, mechanical pump rooms, equipment supply, and comprehensive renovations across Egypt.",
+    "ctaWhatsApp": "Chat Directly on WhatsApp",
+    "ctaQuote": "Request Consultation & Quote",
+    "ctaProjects": "Explore Portfolio",
+    "statsExperience": "Years of Field Experience",
+    "statsExecution": "Turnkey Supply & Execution",
+    "statsEgypt": "Projects Across Egypt"
+  },
+  "trust": {
+    "heading": "Core Pillars of Professional Reliability",
+    "badge1": "15+ Years Hands-on Experience",
+    "desc1": "Direct site execution in complex residential and commercial projects.",
+    "badge2": "Precise Engineering Coordination",
+    "desc2": "Seamless collaboration with engineering consultants and main contractors.",
+    "badge3": "Electromechanical Supply & Fitting",
+    "desc3": "Top-tier pumps, multi-port filters, valves, and specialized underwater LED lighting.",
+    "badge4": "Periodic Maintenance & Troubleshooting",
+    "desc4": "Water treatment, leak diagnostics, deep descaling, and pump overhauls."
+  },
+  "services": {
+    "tag": "Areas of Expertise",
+    "title": "Comprehensive Execution & Technical Services",
+    "subtitle": "End-to-end solutions starting from site assessment and equipment supply to commissioning and ongoing support.",
+    "inquire": "Inquire About This Service",
+    "featuresTitle": "Scope of work includes:"
+  },
+  "projects": {
+    "tag": "Authentic Work Gallery",
+    "title": "Selected Executed & Supervised Projects",
+    "subtitle": "Unedited real on-site photography documenting mechanical execution phases and completed finishes.",
+    "filterAll": "All Work",
+    "filterPools": "Swimming Pools",
+    "filterFountains": "Water Fountains",
+    "filterMechanical": "Pump Rooms & Piping",
+    "filterContracting": "Contracting & Supervision",
+    "viewGallery": "View Details & Full Album",
+    "roleLabel": "Execution Role:",
+    "locationLabel": "Location:",
+    "closeLightbox": "Close Gallery"
+  },
+  "beforeAfter": {
+    "tag": "Measurable Impact",
+    "title": "Before & After Transformations",
+    "subtitle": "Drag the slider to see the dramatic difference achieved through mechanical overhaul, deep restoration, and water balancing.",
+    "before": "Before Renovation",
+    "after": "After Completion",
+    "projectSelector": "Select Case Study:",
+    "scopeTitle": "Executed Renovation Scope:"
+  },
+  "experience": {
+    "tag": "Track Record",
+    "title": "Landmark Projects & Professional Experience",
+    "subtitle": "Professional on-site supervision and mechanical execution contributions to landmark developments across Egypt.",
+    "disclaimer": "Professional Transparency Note: Mahmoud Ismail's specific role and scope are stated clearly for each project without claiming independent ownership of multi-stakeholder developments.",
+    "roleLabel": "Professional Role:",
+    "scopeLabel": "Executed Work Scope:"
+  },
+  "about": {
+    "tag": "Professional Profile",
+    "title": "Mahmoud Ismail — Field Expertise That Builds Trust",
+    "p1": "With over 15 years of dedicated field experience across Egypt, Mahmoud Ismail specializes in the direct execution and electromechanical supervision of swimming pools, water fountains, and outdoor landscape integrations.",
+    "p2": "His workflow centers on active on-site presence, precise coordination with architectural and structural consultants, and the installation of top-grade pressure-rated PVC networks and filtration systems.",
+    "p3": "From luxury private villas in the North Coast, El Gouna, and Cairo to large institutional landmarks, every project receives meticulous attention to detail and reliable post-handover support.",
+    "point1": "Active daily site supervision and quality checks",
+    "point2": "Strict adherence to engineering drawings & tolerances",
+    "point3": "Genuine, verified equipment and component supply",
+    "point4": "Dedicated long-term maintenance and technical support"
+  },
+  "process": {
+    "tag": "Project Roadmap",
+    "title": "How We Work: A Structured 6-Stage Process",
+    "subtitle": "A disciplined engineering methodology ensuring timeline adherence and zero hydraulic faults."
+  },
+  "quoteModal": {
+    "title": "Request a Consultation or Quote",
+    "subtitle": "Specify your project details to generate a formatted WhatsApp message directly to Mahmoud Ismail.",
+    "serviceType": "Required Service Type",
+    "projectScope": "Project Scale & Scope",
+    "location": "Project Location / Governorate",
+    "notes": "Additional Notes or Specific Requirements",
+    "selectNumber": "Select WhatsApp Number:",
+    "submit": "Send Request via WhatsApp",
+    "primaryPhone": "Primary WhatsApp (01112334504)",
+    "secondaryPhone": "Technical Support (01116544788)"
+  },
+  "contact": {
+    "tag": "Direct Inquiries",
+    "title": "Have a Project in Mind or Need Pool Maintenance?",
+    "subtitle": "Get in touch directly to discuss your requirements, schedule a site assessment, or request a technical quote.",
+    "card1Title": "Instant WhatsApp Chat",
+    "card1Desc": "Fastest way to get immediate responses and arrange site visits.",
+    "card2Title": "Technical Consultation Request",
+    "card2Desc": "Comprehensive site inspection, hydraulic pipe sizing, and pump room design review.",
+    "availableEgypt": "Covering projects across Egypt (Cairo, North Coast, El Gouna, Hurghada, Delta)"
+  },
+  "footer": {
+    "brandTitle": "Mahmoud Ismail",
+    "brandSubtitle": "Pools, Fountains & Electromechanical Execution Specialist",
+    "rights": "All rights reserved © 2026 Mahmoud Ismail.",
+    "privacyAttribution": "This platform exclusively showcases authentic on-site project photography.",
+    "quickLinks": "Quick Links",
+    "servicesList": "Core Services",
+    "contactInfo": "Official Contact Numbers",
+    "directChat": "Chat on WhatsApp"
+  },
+  "whatsappFloater": {
+    "title": "Chat with Mahmoud Ismail",
+    "online": "Available on WhatsApp",
+    "primary": "Primary: 01112334504",
+    "secondary": "Technical: 01116544788",
+    "choose": "Choose Contact Channel:"
+  }
+}
